@@ -12,3 +12,4 @@ build_platform:
   osx_arm64: osx_64
   win_arm64: win_64
 conda_install_tool: pixi
+test: native_and_emulated
